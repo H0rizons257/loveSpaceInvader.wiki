@@ -1,12 +1,24 @@
 ## Comment Installer Löve:
 
+### Windows
+
 1- Allez sur https://love2d.org/ et télécharger la version qui convient le mieux à votre system.
    (L'installateur windows-64 bit est inclus dans le fichier DemoTools)
 2- Démarrer l'installateur et noter son emplacement.
 
-## Comment compiler et exécuter un projet Löve:
+### Ubuntu
+
+1- Dans la ligne de commande tapez : sudo apt-get install love
+
+## Comment exécuter un projet Löve:
+
+### Windows
 
 1- "Drag and drop" le dossier entier contenant un main.lua sur le fichier love.exe
+
+### Ubuntu
+
+1- Dans la ligne de commande tapez : love "chemin/vers/dossier/du/jeu/"
 
 ## Comment compiler et exécuter un projet Löve à partir de Notepad++
 
