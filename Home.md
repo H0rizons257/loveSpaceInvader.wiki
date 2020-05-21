@@ -13,7 +13,8 @@
 1- Dans Notepad++ sélectionnez le menu Exécution(Run) puis l'option Exécuter(Run)
 
 2- Entrer, entre guillemets le chemin vers love.exe noté précédemment, un espace, puis, entre guillemets, le chemin vers votre projet
-   Ex: "C:\Program Files\LOVE\love.exe" "C:\Users\Simon\Documents\GitHub\loveSpaceInvader"
+
+Ex: "C:\Program Files\LOVE\love.exe" "C:\Users\Simon\Documents\GitHub\loveSpaceInvader"
 
 3- Enregistrer avec un nom et un raccourcis au choix
 
