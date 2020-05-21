@@ -12,12 +12,12 @@
 
 1- Dans Notepad++ sélectionnez le menu Exécution(Run) puis l'option Exécuter(Run)
 
-2- Entrer, entre guillemets le chemin vers love.exe noté précédemment, un espace, puis, entre guillemets, le chemin vers votre projet
+2- Entrez, entre guillemets, le chemin vers love.exe noté précédemment, un espace, puis, entre guillemets, le chemin vers votre projet
 
 Ex: "C:\Program Files\LOVE\love.exe" "C:\Users\Simon\Documents\GitHub\loveSpaceInvader"
 
-3- Enregistrer avec un nom et un raccourcis au choix
+3- Enregistrez avec un nom et un raccourcis au choix
 
 ## Comment ajouter la saisie automatique de Löve dans Notepad++
 
-1- Ajouter le fichier lua.xml (disponible dans le fichier DemoTools) dans le dossier ...\Notepad++\plugins\APIs
+1- Ajoutez le fichier lua.xml (disponible dans le fichier DemoTools) dans le dossier ...\Notepad++\plugins\APIs
