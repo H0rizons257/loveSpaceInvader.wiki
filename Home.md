@@ -20,7 +20,7 @@
 
 1- Dans la ligne de commande tapez : love "chemin/vers/dossier/du/jeu/"
 
-## Comment compiler et exécuter un projet Löve à partir de Notepad++
+## Comment compiler et exécuter un projet Löve à partir de Notepad++ (Windows seulement)
 
 1- Dans Notepad++ sélectionnez le menu Exécution(Run) puis l'option Exécuter(Run)
 
