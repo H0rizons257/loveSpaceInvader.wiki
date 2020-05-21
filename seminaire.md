@@ -26,3 +26,7 @@ Atelier 3 : Tirer les ennemis
 Atelier 4 : Ajout de musique et de son
 
 Atelier 5 : Au choix (score, pause, image de fond)
+
+## Exigences configuration du participant
+
+Un éditeur de texte (Le présentateur utilise Notepad++)
