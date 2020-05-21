@@ -10,3 +10,9 @@ Löve est une infrastructure permettant de développer des jeux en deux dimensio
 ### Lua : 
 
 Lua est un langage interprété qui possède des avantages très similaires à Löve, c’est à dire gratuit, simple et multi-plateforme. Mais ses plus gros avantages sont sa vitesse et sa facilitée à être intégré dans d’autres applications. En entreprise, on l’utilise dans des applications principalement faites avec d’autre langages pour faire une section qui doit être rapide. C’est le langage interprété le plus rapide en ce moment et, par conséquent, le langage le plus utilisé dans le domaine du jeux vidéo au niveau des scripts. Il est utilisé dans les jeux World of Warcraft et Angry birds. Malgré que Lua soit capable d’implémenter des concepts complexe comme l’objet, le fait qu’ils ne soit pas disponible aussi facilement que Java, par exemple, représente, selon moi une faiblesse qui fait que sa place reste dans la création de scripts.
+
+## Programmation guidée
+
+### Création d'un Space Invader
+
+
