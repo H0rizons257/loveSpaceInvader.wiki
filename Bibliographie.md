@@ -2,6 +2,8 @@ Voici les sites que j’ai consulté pour préparer ma présentation
 
 Site officiel de Löve : https://love2d.org/
 
+Information supplémentaires : https://fr.wikipedia.org/wiki/L%C3%96VE
+
 Documentation Löve : https://love2d.org/wiki/Main_Page
 
 Sheepolution, programmer en löve : https://sheepolution.com/learn/book/contents
