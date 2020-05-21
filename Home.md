@@ -10,9 +10,11 @@
 
 ## Comment compiler et exécuter un projet Löve à partir de Notepad++
 
-1- Dans Notepad++ sélectionner le menu Exécution(Run) puis l'option Exécuter(Run)
+1- Dans Notepad++ sélectionnez le menu Exécution(Run) puis l'option Exécuter(Run)
+
 2- Entrer, entre guillemets le chemin vers love.exe noté précédemment, un espace, puis, entre guillemets, le chemin vers votre projet
    Ex: "C:\Program Files\LOVE\love.exe" "C:\Users\Simon\Documents\GitHub\loveSpaceInvader"
+
 3- Enregistrer avec un nom et un raccourcis au choix
 
 ## Comment ajouter la saisie automatique de Löve dans Notepad++
