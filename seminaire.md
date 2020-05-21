@@ -15,4 +15,14 @@ Lua est un langage interprété qui possède des avantages très similaires à L
 
 ### Création d'un Space Invader
 
+Atelier 0 : Installation et configuration de l’environnement local.
 
+Atelier 1 : Mouvement du joueur
+
+Atelier 2 : Mouvement des ennemis
+
+Atelier 3 : Tirer les ennemis
+
+Atelier 4 : Ajout de musique et de son
+
+Atelier 5 : Au choix (score, pause, image de fond)
