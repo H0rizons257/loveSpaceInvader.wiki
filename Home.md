@@ -4,6 +4,7 @@
 
 1- Allez sur https://love2d.org/ et télécharger la version qui convient le mieux à votre system.
    (L'installateur windows-64 bit est inclus dans le fichier DemoTools)
+
 2- Démarrer l'installateur et noter son emplacement.
 
 ### Ubuntu
